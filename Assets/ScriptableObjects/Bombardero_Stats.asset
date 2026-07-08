@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2c3d4e5f67890123456789012345abc, type: 3}
+  m_Name: Bombardero_Stats
+  m_EditorClassIdentifier: Assembly-CSharp::TowerStats
+  _struct:
+    BulletPrefab: {fileID: 23998465498675690, guid: bb87739e46f8b41308476f5e7ef24a0f, type: 3}
+    Damage: 3
+    FireRate: 0.6
+    ProjectileSpeed: 8
+    DoubleShotEnabled: 0
+    DoubleShotSeparation: 0.3
+    DoubleShotSymmetric: 1
+    AoeOnHitEnabled: 1
+    AoeRadius: 3.5
